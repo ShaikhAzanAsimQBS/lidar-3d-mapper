@@ -1,0 +1,18 @@
+# Scan data: large and contains camera photos. Keep it local (or share it separately).
+scans/
+
+# Python
+__pycache__/
+*.pyc
+
+# Android / Gradle build output and machine-specific files
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+*.apk
+
+# IDE / CMake
+.idea/
+cmake-build-*/
